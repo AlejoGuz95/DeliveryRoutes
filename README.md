@@ -131,6 +131,8 @@ dotnet run -- city_mini.txt packages_mini.txt A
 La ejecución permite validar el funcionamiento del algoritmo con un
 conjunto reducido de ubicaciones y paquetes.
 
+Como resultado muestra 2.44 km
+
 ### Caso principal
 
 El caso principal se ejecuta mediante:
